@@ -20,7 +20,7 @@ class TestStudentProject(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         print("\n" + "=" * 50)
-        print("         UNIT TEST EXECUTION")
+        print("         UNIT TEST EXECUTION !")
         print("=" * 50 + "\n")
 
     def setUp(self):
